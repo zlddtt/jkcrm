@@ -14,10 +14,10 @@
   "category": "sales",
   "tags": ["crm", "sales", "customer-management", "follow-up", "jianke-crm"],
   "skills": [
-    "skills/crm-toolkit",
-    "skills/customer-manager",
-    "skills/followup-assistant",
-    "skills/pipeline-report",
-    "skills/crm-setup-guide"
+    "./skills/crm-toolkit",
+    "./skills/customer-manager",
+    "./skills/followup-assistant",
+    "./skills/pipeline-report",
+    "./skills/crm-setup-guide"
   ]
 }

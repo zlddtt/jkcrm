@@ -1,0 +1,23 @@
+{
+  "name": "crm-assistant",
+  "displayName": "My CRM Assistant",
+  "displayNameEn": "My CRM Assistant",
+  "displayNameCn": "我的 CRM助理",
+  "version": "1.0.0",
+  "description": "A multi-tenant CRM toolkit for sales and customer-success teams: manage customers, follow-ups, pipeline analysis and team onboarding through the 简客 CRM (Jianke CRM) MCP service.",
+  "descriptionEn": "A multi-tenant CRM toolkit for sales and customer-success teams: manage customers, follow-ups, pipeline analysis and team onboarding through the 简客 CRM (Jianke CRM) MCP service.",
+  "descriptionZh": "面向销售与客户成功团队的多租户 CRM 助理：通过简客 CRM（Jianke CRM）MCP 服务完成客户管理、跟进提醒、经营分析、批量导入导出与团队开户。",
+  "author": {
+    "name": "Jianke CRM",
+    "url": "https://crm.tokentran.com"
+  },
+  "category": "sales",
+  "tags": ["crm", "sales", "customer-management", "follow-up", "jianke-crm"],
+  "skills": [
+    "./skills/crm-toolkit",
+    "./skills/customer-manager",
+    "./skills/followup-assistant",
+    "./skills/pipeline-report",
+    "./skills/crm-setup-guide"
+  ]
+}
