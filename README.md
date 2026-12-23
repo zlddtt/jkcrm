@@ -1,8 +1,17 @@
 # 我的 CRM助理（My CRM Assistant）
 
-面向销售与客户成功团队的多租户 CRM 助理插件，基于 **简客 CRM（Jianke CRM）** MCP 服务，把日常客户经营工作打包成 4 个可直接调用的技能：客户管理、跟进助手、经营分析、账户与团队。通过自然语言即可完成客户增删改查、今日/逾期跟进提醒、经营看板分析、批量导入导出，以及新租户注册与成员邀请。
+面向销售与客户成功团队的多租户 CRM 助理专家套件（插件），基于 **简客 CRM（Jianke CRM）** MCP 服务，把日常客户经营工作打包成 4 个可直接调用的技能：客户管理、跟进助手、经营分析、账户与团队。通过自然语言即可完成客户增删改查、今日/逾期跟进提醒、经营看板分析、批量导入导出，以及新租户注册与成员邀请。
 
 > **说明：** 本插件辅助日常 CRM 操作，所有写入类结果（新建/更新/导入）均建议在执行前核对确认。数据以简客 CRM 实际接口返回为准。
+
+## 安装（30 秒）
+
+```bash
+git clone https://github.com/zlddtt/jkcrm.git \
+  ~/.qwenworkcn/plugins-custom/crm-assistant
+```
+
+重启 QwenWork → 「设置 → 专家套件」启用「我的 CRM助理」。完整说明与 Windows 路径见 [INSTALL.md](INSTALL.md)，连接器配置见 [CONNECTORS.md](CONNECTORS.md)。
 
 ## 适用角色
 

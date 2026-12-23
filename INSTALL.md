@@ -9,14 +9,14 @@
 **macOS / Linux**
 
 ```bash
-git clone https://github.com/<你的用户名>/crm-assistant.git \
+git clone https://github.com/zlddtt/jkcrm.git \
   ~/.qwenworkcn/plugins-custom/crm-assistant
 ```
 
 **Windows（PowerShell）**
 
 ```powershell
-git clone https://github.com/<你的用户名>/crm-assistant.git `
+git clone https://github.com/zlddtt/jkcrm.git `
   "$env:USERPROFILE\.qwenworkcn\plugins-custom\crm-assistant"
 ```
 
