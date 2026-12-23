@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jianke-crm": {
+      "type": "guided-setup",
+      "_setup": {
+        "url": "https://crm.tokentran.com/mcp/docs",
+        "description": "1. Sign in at https://crm.tokentran.com\n2. Go to Personal Center → MCP Access Token → create a token with scopes crm:read + crm:write\n3. Copy the token (starts with jk_live_)\n4. Server URL: https://crm.tokentran.com/mcp\n5. Header: Authorization: Bearer <your jk_live_ token>\nSee https://crm.tokentran.com/mcp/docs for full details.",
+        "descriptionZh": "1. 登录 https://crm.tokentran.com\n2. 进入「个人中心 → MCP 访问令牌」，新建并勾选 crm:read + crm:write\n3. 复制生成的令牌（jk_live_ 开头）\n4. 服务地址：https://crm.tokentran.com/mcp\n5. 请求头：Authorization: Bearer <你的 jk_live_ 令牌>\n详见 https://crm.tokentran.com/mcp/docs"
+      }
+    }
+  }
+}
